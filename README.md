@@ -14,5 +14,5 @@ python train.py    --data_dir ../eot_data/english --out mine.csv
 python score.py    --data_dir ../eot_data/english --pred mine.csv
 ```
 
-Log every score in RUNLOG.md. Listen to your errors : that is where the
+Log every score in RUNLOG.md. Listen to your errors, that is where the
 points are.
